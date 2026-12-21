@@ -24,6 +24,16 @@ x install tio
 | Meson | 172 | 5 | 25 | 5 |
 | Lua | 71 | 0 | 4 | 5 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (4/10) — Found 12/29 approved changesets -- score normalized to 4
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/tio/tio>
@@ -38,7 +48,7 @@ x install tio
 
 ## 流行度
 
-- **Star**: 3,268 · **Fork**: 223 · **开放 issue**: 221 · **贡献者**: 60
+- **Star**: 3,269 · **Fork**: 223 · **开放 issue**: 221 · **贡献者**: 60
 
 ## 累计统计
 
@@ -48,12 +58,12 @@ x install tio
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 2 | 0 | 3 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 3 | 0 | 4 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 7 | 1 | 4 | 0 |
-| 360d | 2025-12-25 | 0 | 1 | 14 | 2 | 10 | 1 |
-| last720d | 2024-12-30 | 1 | 16 | 16 | 18 | 39 | 42 |
+| 30d | 2026-11-21 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 2 | 0 | 3 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 3 | 0 | 4 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 7 | 1 | 4 | 0 |
+| 360d | 2025-12-26 | 0 | 1 | 13 | 2 | 10 | 1 |
+| last720d | 2024-12-31 | 1 | 16 | 16 | 18 | 39 | 42 |
 
 ## Release 资产
 
@@ -72,4 +82,4 @@ tio 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:28:58Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:03:05Z._
