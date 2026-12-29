@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,274 · **Forks**: 224 · **Open issues**: 221 · **Contributors**: 60
+- **Stars**: 3,276 · **Forks**: 225 · **Open issues**: 221 · **Contributors**: 60
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 2 | 0 | 3 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 3 | 0 | 4 | 0 |
-| last180d | 2026-07-01 | 0 | 0 | 7 | 1 | 4 | 0 |
-| 360d | 2026-01-02 | 0 | 1 | 13 | 2 | 10 | 1 |
-| last720d | 2025-01-07 | 1 | 16 | 16 | 18 | 39 | 42 |
+| 30d | 2026-11-29 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 2 | 0 | 3 | 0 |
+| 90d | 2026-09-30 | 0 | 0 | 3 | 0 | 4 | 0 |
+| last180d | 2026-07-02 | 0 | 0 | 7 | 1 | 4 | 0 |
+| 360d | 2026-01-03 | 0 | 1 | 13 | 2 | 10 | 1 |
+| last720d | 2025-01-08 | 1 | 16 | 16 | 18 | 39 | 42 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for tio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:10:58Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:33:57Z._
