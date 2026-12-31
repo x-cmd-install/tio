@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 2 | 0 | 3 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 3 | 0 | 3 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 7 | 1 | 4 | 0 |
-| 360d | 2026-01-04 | 0 | 1 | 13 | 2 | 10 | 1 |
-| last720d | 2025-01-09 | 1 | 16 | 16 | 18 | 39 | 42 |
+| 30d | 2026-12-01 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 2 | 0 | 3 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 2 | 0 | 3 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 7 | 1 | 4 | 0 |
+| 360d | 2026-01-05 | 0 | 1 | 13 | 2 | 10 | 1 |
+| last720d | 2025-01-10 | 1 | 16 | 16 | 18 | 39 | 42 |
 
 ## Release assets
 
@@ -72,24 +72,6 @@ Lowest-scoring checks:
 | [tio-3.9.tar.xz](https://github.com/tio/tio/releases/download/v3.9/tio-3.9.tar.xz) | 3.3 MiB | `other` |
 | [tio-3.9.tar.xz.asc](https://github.com/tio/tio/releases/download/v3.9/tio-3.9.tar.xz.asc) | 833 B | `other` |
 | [tio-3.9.tar.xz.sha256sum](https://github.com/tio/tio/releases/download/v3.9/tio-3.9.tar.xz.sha256sum) | 81 B | `other` |
-
-## Distribution status
-
-Reported by **111** distros on [repology.org](https://repology.org/project/tio). **67** are ✅ on the latest upstream release, **38** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.9` | ✅ latest |
-| Debian 14 | `3.9` | ✅ latest |
-| Debian 13 | `3.9` | ✅ latest |
-| Ubuntu 26.04 LTS | `3.9` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.7` | ⚠️ outdated |
-| Homebrew | `3.9` | ✅ latest |
-| Fedora rawhide | `3.9` | ✅ latest |
-| Nix unstable | `3.9` | ✅ latest |
-| Void | `3.9` | ✅ latest |
-| Alpine edge | `3.9` | ✅ latest |
-| openSUSE Tumbleweed | `3.9` | ✅ latest |
 
 ## Improve this data
 
@@ -100,4 +82,4 @@ Install metadata for tio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:03:58Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:01:43Z._
